@@ -15,6 +15,7 @@
 - [1793732133343_YianAnYe_Quick-Case-5.pdf](https://drive.google.com/file/d/1Ile9yKdRUs97te4bn3peNSCecOJ3bsnE/view?usp=drivesdk)
 - [1793732128546_YianAnYe_Quick-Case-3.pdf](https://drive.google.com/file/d/1bgTas0EdqaXLSjMngk_nA_0Mjl4O1oR0/view?usp=drivesdk)
 - [1793732125819_YianAnYe_Quick-Cases-1-2.pdf](https://drive.google.com/file/d/1KSaFLElzyBjuh3RriMClM_L-5R8uzO5E/view?usp=drivesdk)
+- [1793732031657_YianAnYe_Case-01.pdf](https://drive.google.com/file/d/1aCXn-h37z1Q4vsKQteT1osl5ipXnmds2/view?usp=drivesdk)
 ## [Colab Notebooks](https://drive.google.com/drive/folders/1kgIBCKW68q-uG_PsGE7G9h8lJR8Ydh-C)
 - [judgement_summary_gpt](https://colab.research.google.com/drive/1k7LWcbFiGQjBZy0f3_DTsFcYs9d9veQ9)
 - [Untitled0.ipynb](https://colab.research.google.com/drive/1CV7f0ZsbzOzxIy93ykTQVS3Ka2uIXVd3)
