@@ -9,6 +9,7 @@
 - [第33組.zip](https://drive.google.com/file/d/1Er2ums8U2FOMsCv0sEp8f0psYNYv8uNK/view?usp=drivesdk)
 - [TableOfContentScript](https://script.google.com/d/1cR28iG960O3N63pspy4eJa2aZkTo-xfDf5CYsBALKsF7eGEVYQt9wT-0/edit?usp=drivesdk)
 - [目錄連結](https://docs.google.com/document/d/1wGiUWIP7Osg_ltAwvaQmcE5d6UFkK5MESmHZKVHb50g/edit?usp=drivesdk)
+## [推理案件](https://drive.google.com/drive/folders/1j3PRfB9GG1KSvQicNQVlwUd9a1ZiUqRM)
 ## [Colab Notebooks](https://drive.google.com/drive/folders/1kgIBCKW68q-uG_PsGE7G9h8lJR8Ydh-C)
 - [judgement_summary_gpt](https://colab.research.google.com/drive/1k7LWcbFiGQjBZy0f3_DTsFcYs9d9veQ9)
 - [Untitled0.ipynb](https://colab.research.google.com/drive/1CV7f0ZsbzOzxIy93ykTQVS3Ka2uIXVd3)
